@@ -1,21 +1,20 @@
-bananimations.ban
+# bananimations.ban
 Gives the player permission to ban with an animation.
 
-bananimations.ipban
+# bananimations.ipban
 Gives the player permission to ipban with an animation.
 
-bananimations.tempban
+# bananimations.tempban
 Gives the player permission to tempban with an animation.
 
-bananimations.kick
+# bananimations.kick
 Gives the player permission to kick with an animation.
 
-bananimations.mute
+# bananimations.mute
 Gives the player permission to mute with an animation.​
 
-
-bananimations.tempmute
+# bananimations.tempmute
 Gives the player permission to tempmute with an animation.
 
-bananimations.bypass
+# bananimations.bypass
 Gives the player permission to bypass begin banned
