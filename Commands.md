@@ -1,17 +1,17 @@
-/ba (ban/ipban/tempban) [player] [animation] [other ban args.(reason)]
+# /ba (ban/ipban/tempban) [player] [animation] [other ban args.(reason)]
 Ban/ipBan/TempBan a player, while playing an animation.
 
-/ba kick [player] [animation] [other ban args.(reason)]
+# /ba kick [player] [animation] [other ban args.(reason)]
 Kick a player using an animation.
 
-/ba (mute/tempmute)
+# /ba (mute/tempmute)
 mute/unmute a player using an animation
 
-/ba test [player] [animation]
+# /ba test [player] [animation]
 play the animation to a player.
 
-/ba help
+# /ba help
 Lists all of the commands.
 
-/ba list
+# /ba list
 Lists all of the available animations.
