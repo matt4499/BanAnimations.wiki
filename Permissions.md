@@ -17,4 +17,4 @@ Gives the player permission to mute with an animation.​
 Gives the player permission to tempmute with an animation.
 
 # bananimations.bypass
-Gives the player permission to bypass begin banned
+Gives the player permission to bypass being banned.
