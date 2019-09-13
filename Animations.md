@@ -1,2 +1,2 @@
 # GWEN
-![](https://gfycat.com/weepycarefulamericanblackvulture)
+![](https://thumbs.gfycat.com/WeepyCarefulAmericanblackvulture-mobile.mp4)
