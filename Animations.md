@@ -1,24 +1,15 @@
-# GWEN
-https://gfycat.com/weepycarefulamericanblackvulture
-# CAGE
-https://gfycat.com/remorsefuldeterminediriomotecat
-# CARFALL
-https://gfycat.com/snoopyfewatlanticridleyturtle
-# EXPLODE
-https://gfycat.com/plumpdeadlyconure
-# FREEZE 
-https://gfycat.com/jollycompetentbellsnake
-# LIGHTNING
-https://gfycat.com/optimisticartisticbug
-# METEOR
-https://gfycat.com/firstinsistentbee
-# PIG
-https://gfycat.com/eagerslimindianjackal
-# SNAPTRAP
-https://gfycat.com/cavernousapprehensiveconch
-# SPIT
-https://gfycat.com/complicateddeafeningamericanalligator
-# SWORDFALL
-https://gfycat.com/pastelclearcutkouprey
-# YINYANG
-https://gfycat.com/colorlessastonishingamericanbulldog
+# List of animation names (case-insensitive) to be used when 'RANDOM' is selected.
+# If this list is empty or missing, 'RANDOM' will choose from ALL available animations.
+RandomAnimationPool:
+  - gwen
+  - swordfall
+  - cage
+  - explode
+  - yinyang
+# - meteor # Example: Commented out, so Meteor won't be chosen by RANDOM
+# - carfall # Example: Also excluded
+# - freeze
+# - lightning
+# - spit
+# - pig
+# - snaptrap
