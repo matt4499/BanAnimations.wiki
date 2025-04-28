@@ -14,9 +14,9 @@
 
 # "Random" Animation Pool
 
-`
-# List of animation names (case-insensitive) to be used when 'RANDOM' is selected.
-# If this list is empty or missing, 'RANDOM' will choose from ALL available animations.
+ List of animation names (case-insensitive) to be used when 'RANDOM' is selected.
+ If this list is empty or missing, 'RANDOM' will choose from ALL available animations.
+```
 RandomAnimationPool:
   - gwen
   - swordfall
@@ -30,4 +30,4 @@ RandomAnimationPool:
 # - spit
 # - pig
 # - snaptrap
-`
+```
