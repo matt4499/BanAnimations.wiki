@@ -6,6 +6,7 @@ RandomAnimationPool:
   - cage
   - explode
   - yinyang
+
 \# - meteor # Example: Commented out, so Meteor won't be chosen by RANDOM
 \# - carfall # Example: Also excluded
 \# - freeze
